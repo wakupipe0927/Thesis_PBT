@@ -1,0 +1,25 @@
+# Dependencies and local environments
+node_modules/
+.venv/
+venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Build outputs
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store

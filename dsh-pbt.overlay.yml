@@ -1,0 +1,8 @@
+# dsh-pbt overlay: inject the PBT tool into an existing dsh profile.
+# Usage:
+#   cd deepseek-harness
+#   DEEPSEEK_API_KEY=<key> pnpm dsh headless --patch ../dsh-pbt/dsh-pbt.overlay.yml "<task>"
+
+- insert:
+    - id: dsh-pbt
+      name: 'dsh-pbt'
